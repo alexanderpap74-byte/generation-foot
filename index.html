@@ -107,6 +107,9 @@ footer{background:var(--nuit);color:#e9dfe2;padding:48px 0 36px;font-size:.95rem
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 footer strong{font-family:'Barlow Condensed';font-size:1.5rem;color:#fff;letter-spacing:.03em}
 
+.brand span,.menu a,.nav .btn{white-space:nowrap}
+@media (max-width:1240px){.menu{gap:26px}.nav .btn{padding:12px 18px;font-size:.92rem}.brand span{font-size:1.5rem}}
+@media (max-width:1100px){.nav .btn{display:none}}
 @media (max-width:960px){
  .menu{display:none;position:absolute;top:84px;left:0;right:0;background:var(--ecru);flex-direction:column;gap:0;border-bottom:1px solid #eadfe2}
  .menu.open{display:flex}.menu a{padding:16px 32px}
